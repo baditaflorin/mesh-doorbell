@@ -122,7 +122,7 @@ function Body({ room, config }: { room: YRoom; config: MeshConfig }) {
             🔔 RING
           </button>
           <p className="bell-help">
-            Print the QR for this URL and stick it on your door. Visitors scan and tap RING.
+            Tap Invite, print the QR code and stick it on your door. Visitors scan and tap RING.
           </p>
         </>
       )}
